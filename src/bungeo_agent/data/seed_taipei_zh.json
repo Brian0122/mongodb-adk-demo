@@ -1,0 +1,85 @@
+{
+  "stalls": [
+    {
+      "_id": "stall-taipei_zh-venue",
+      "name": "台大博雅館紅豆餅",
+      "neighborhood": "臺北市大安區",
+      "location": {"type": "Point", "coordinates": [121.5367001, 25.0188448]},
+      "location_description": "國立臺灣大學博雅教學館",
+      "location_attribution": "Google Maps",
+      "location_note": "虛構的示範攤位，位於建物參考點，並非實際店家，也不是南側入口位置。",
+      "offerings": [{"filling": "custard", "label": "卡士達"}],
+      "texture": ["soft"],
+      "description": "就在演講場地旁的卡士達紅豆餅，麵糊厚實蓬鬆，外皮偏軟。",
+      "queue_note": "虛構排隊約兩分鐘，並非即時排隊資訊。",
+      "search_text": "台大博雅館紅豆餅。臺北市大安區。國立臺灣大學博雅教學館旁的紅豆餅（車輪餅）。卡士達內餡，麵糊厚實蓬鬆、外皮偏軟，不是薄脆外皮。聽完演講可以快速外帶。虛構示範攤位。"
+    },
+    {
+      "_id": "stall-taipei_zh-crispy",
+      "name": "公館站脆皮紅豆餅",
+      "neighborhood": "臺北市大安區",
+      "location": {"type": "Point", "coordinates": [121.5361853, 25.0131563]},
+      "location_description": "捷運公館站",
+      "location_attribution": "Google Maps",
+      "location_note": "虛構的示範攤位，位於車站參考點，並非實際店家，也不代表特定出口。",
+      "offerings": [{"filling": "custard", "label": "卡士達"}, {"filling": "red_bean", "label": "紅豆"}],
+      "texture": ["crispy", "moist"],
+      "description": "外皮薄脆會喀滋作響，卡士達一路包到邊邊，也有紅豆口味。",
+      "queue_note": "虛構排隊約五分鐘，並非即時排隊資訊。",
+      "search_text": "公館站脆皮紅豆餅。臺北市大安區。卡士達或紅豆口味的紅豆餅（車輪餅）。外皮薄脆、咬下去喀滋作響，內餡飽滿一路包到邊邊，裡面濕潤。是細緻的脆皮，不是厚實蓬鬆的麵糊。虛構示範攤位。"
+    },
+    {
+      "_id": "stall-taipei_zh-taro",
+      "name": "台大正門芋頭紅豆餅",
+      "neighborhood": "臺北市大安區",
+      "location": {"type": "Point", "coordinates": [121.5338416, 25.0168952]},
+      "location_description": "國立臺灣大學正門",
+      "location_attribution": "Google Maps",
+      "location_note": "虛構的示範攤位，位於公共地標參考點，並非實際店家位置。",
+      "offerings": [{"filling": "taro", "label": "芋頭"}],
+      "texture": ["soft"],
+      "description": "台大正門附近的軟皮紅豆餅，包著濃厚芋泥內餡。",
+      "queue_note": "虛構排隊約三分鐘，並非即時排隊資訊。",
+      "search_text": "台大正門芋頭紅豆餅。臺北市大安區。芋泥內餡的紅豆餅（車輪餅），麵糊柔軟蓬鬆，排隊很短。國立臺灣大學正門附近，可以快速外帶。虛構示範攤位。"
+    },
+    {
+      "_id": "stall-taipei_zh-queue",
+      "name": "台電大樓站紅豆餅",
+      "neighborhood": "臺北市中正區",
+      "location": {"type": "Point", "coordinates": [121.5289014, 25.0199806]},
+      "location_description": "捷運台電大樓站",
+      "location_attribution": "Google Maps",
+      "location_note": "虛構的示範攤位，位於車站參考點，並非實際店家，也不代表特定出口。",
+      "offerings": [{"filling": "custard", "label": "卡士達"}, {"filling": "red_bean", "label": "紅豆"}],
+      "texture": ["crispy"],
+      "description": "脆皮的卡士達和紅豆口味紅豆餅，下午常大排長龍。",
+      "queue_note": "虛構排隊約二十分鐘，並非即時排隊資訊。",
+      "search_text": "台電大樓站紅豆餅。臺北市中正區。卡士達或紅豆口味的脆皮紅豆餅（車輪餅）。在這個虛構情境中，下午大排長龍，要等二十分鐘，不適合趕時間快速外帶。虛構示範攤位。"
+    },
+    {
+      "_id": "stall-taipei_zh-outside",
+      "name": "中正紀念堂紅豆餅",
+      "neighborhood": "臺北市中正區",
+      "location": {"type": "Point", "coordinates": [121.5201832, 25.035502]},
+      "location_description": "中正紀念堂",
+      "location_attribution": "Google Maps",
+      "location_note": "虛構的示範攤位，位於公共地標參考點，並非實際店家位置。",
+      "offerings": [{"filling": "red_bean", "label": "紅豆"}],
+      "texture": ["crispy"],
+      "description": "脆皮紅豆餅，紅豆內餡很飽滿；位於演講場地 1.5 公里搜尋範圍外。",
+      "queue_note": "虛構排隊約三分鐘，並非即時排隊資訊。",
+      "search_text": "中正紀念堂紅豆餅。臺北市中正區。甜紅豆內餡飽滿、外皮酥脆的紅豆餅（車輪餅）。位於台大博雅教學館 1.5 公里範圍外，用來比較距離篩選。虛構示範攤位。"
+    }
+  ],
+  "visits": [
+    {"_id": "visit-taipei_zh-crispy-3", "user_id": "demo-user", "stall_id": "stall-taipei_zh-crispy", "stall_name": "公館站脆皮紅豆餅", "neighborhood": "臺北市大安區", "days_ago": 3, "filling": "custard", "rating": 5, "note": "薄薄的外皮咬下去喀滋作響，卡士達一路包到邊邊。"},
+    {"_id": "visit-taipei_zh-crispy-10", "user_id": "demo-user", "stall_id": "stall-taipei_zh-crispy", "stall_name": "公館站脆皮紅豆餅", "neighborhood": "臺北市大安區", "days_ago": 10, "filling": "red_bean", "rating": 4, "note": "紅豆餡不會太甜，邊邊很酥脆。"},
+    {"_id": "visit-taipei_zh-crispy-20", "user_id": "demo-user", "stall_id": "stall-taipei_zh-crispy", "stall_name": "公館站脆皮紅豆餅", "neighborhood": "臺北市大安區", "days_ago": 20, "filling": "red_bean", "rating": 5, "note": "下班回家又順路買了。很喜歡它的薄皮。"},
+    {"_id": "visit-taipei_zh-taro-5", "user_id": "demo-user", "stall_id": "stall-taipei_zh-taro", "stall_name": "台大正門芋頭紅豆餅", "neighborhood": "臺北市大安區", "days_ago": 5, "filling": "taro", "rating": 4, "note": "芋泥內餡很濃厚，幾乎不用排隊就買到了。"},
+    {"_id": "visit-taipei_zh-taro-15", "user_id": "demo-user", "stall_id": "stall-taipei_zh-taro", "stall_name": "台大正門芋頭紅豆餅", "neighborhood": "臺北市大安區", "days_ago": 15, "filling": "taro", "rating": 3, "note": "麵糊很蓬鬆。下次想吃外皮更脆一點的。"},
+    {"_id": "visit-taipei_zh-venue-12", "user_id": "demo-user", "stall_id": "stall-taipei_zh-venue", "stall_name": "台大博雅館紅豆餅", "neighborhood": "臺北市大安區", "days_ago": 12, "filling": "custard", "rating": 3, "note": "離博雅館很近很方便，麵糊厚實柔軟。"}
+  ],
+  "profiles": [
+    {"_id": "demo-user", "preferences": {"favorite_fillings": ["red_bean"], "preferred_texture": ["crispy"]}}
+  ]
+}

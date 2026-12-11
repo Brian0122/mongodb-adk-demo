@@ -13,7 +13,9 @@ from bungeo_agent.seed_data import (
 
 
 @pytest.mark.parametrize(
-    ("venue", "alternative"), [("seoul", "pizza"), ("incheon", "pizza"), ("taipei", "taro")],
+    ("venue", "alternative"), [
+        ("seoul", "pizza"), ("incheon", "pizza"), ("taipei", "taro"), ("taipei_zh", "taro"),
+    ],
 )
 def test_seed_data_has_one_recent_custard_answer_and_clear_visit_winner(
     venue, alternative,
@@ -46,6 +48,7 @@ def test_seed_data_has_one_recent_custard_answer_and_clear_visit_winner(
         ("seoul", (127.0306229, 37.500961)),
         ("incheon", (126.6465638, 37.3887576)),
         ("taipei", (121.5367001, 25.0188448)),
+        ("taipei_zh", (121.5367001, 25.0188448)),
     ],
 )
 def test_seeded_stalls_cover_nearby_filters_and_radius_boundary(venue, center) -> None:
@@ -108,7 +111,11 @@ def test_hongdoubing_seed_defaults_to_taipei_without_bite_order(monkeypatch) -> 
 
 
 @pytest.mark.parametrize(
-    ("theme", "venue"), [("hongdoubing", "seoul"), ("bungeoppang", "taipei")],
+    ("theme", "venue"),
+    [
+        ("hongdoubing", "seoul"), ("bungeoppang", "taipei"),
+        ("hongdoubing", "taipei_zh"), ("hongdoubing_zh", "taipei"),
+    ],
 )
 def test_mismatched_theme_and_venue_fail_before_database_access(
     monkeypatch, theme, venue,

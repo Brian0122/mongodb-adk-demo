@@ -1,0 +1,27 @@
+# MongoDB-brand dark theme for the presenter UI only.
+# Streamlit reads this script-level file just for dev/demo_ui/app.py;
+# dev/streamlit/ and ADK Web are unaffected.
+# Palette: MongoDB brand / LeafyGreen colors.
+
+[theme]
+base = "dark"
+primaryColor = "#00ED64"              # Spring Green
+backgroundColor = "#001E2B"           # Slate Blue
+secondaryBackgroundColor = "#112733"  # gray dark4
+textColor = "#E8EDEB"                 # gray light2
+linkColor = "#0498EC"                 # blue light1 (readable on dark)
+borderColor = "#3D4F58"               # gray dark2
+codeBackgroundColor = "#112733"
+showWidgetBorder = true
+baseRadius = "medium"
+font = "sans-serif"
+codeFont = "monospace"
+
+[theme.sidebar]
+backgroundColor = "#112733"           # a step lighter than the main area
+secondaryBackgroundColor = "#21313C"  # gray dark3
+textColor = "#E8EDEB"
+primaryColor = "#00ED64"
+borderColor = "#3D4F58"
+codeBackgroundColor = "#21313C"
+linkColor = "#00ED64"

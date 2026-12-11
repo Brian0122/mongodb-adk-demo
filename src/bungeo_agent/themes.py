@@ -73,6 +73,23 @@ THEMES = {
         geocoding_region="tw",
         venues=("taipei",),
     ),
+    "hongdoubing_zh": DemoTheme(
+        name="hongdoubing_zh",
+        assistant_name="紅豆餅小幫手",
+        food_name="紅豆餅 (Taiwanese wheel cakes, also called 車輪餅)",
+        response_language="Traditional Chinese as used in Taiwan (zh-TW), never Simplified Chinese",
+        filling_labels={"custard": "卡士達", "red_bean": "紅豆", "taro": "芋頭"},
+        filling_aliases={
+            "custardcream": "custard", "奶油": "custard", "克林姆": "custard",
+            "紅豆泥": "red_bean", "芋泥": "taro",
+        },
+        filling_suffixes=(
+            "紅豆餅", "車輪餅", "今川燒", "口味", "hongdoubing", "wheelcakes", "wheelcake",
+        ),
+        geocoding_language="zh-TW",
+        geocoding_region="tw",
+        venues=("taipei_zh",),
+    ),
 }
 
 

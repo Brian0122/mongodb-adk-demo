@@ -18,6 +18,7 @@ SEED_FILES = {
     "seoul": "seed.json",
     "incheon": "seed_incheon.json",
     "taipei": "seed_taipei.json",
+    "taipei_zh": "seed_taipei_zh.json",
 }
 DEMO_COLLECTIONS = (
     "stalls", "visits", "profiles", "sessions", "events", "app_states",
