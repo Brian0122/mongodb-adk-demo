@@ -83,7 +83,8 @@ Unit tests replace external API and database access with test doubles. Validate 
 
 ## Documentation languages
 
-- English is the default: root `README.md` and `docs/*.md`.
+- Traditional Chinese (Taiwan): root `README.md`.
+- English: `README.en.md` and `docs/*.md`.
 - Korean: `README.ko.md` and matching filenames under `docs/ko/`.
 - Scenario-specific guides, such as the Taiwan walkthrough, can be English-only. Language directories distinguish translations, not themes.
 - Keep commands, schemas, tool names, limits, and deletion warnings aligned, and retain each page's language-switch link.

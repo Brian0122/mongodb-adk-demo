@@ -83,7 +83,8 @@ uv run python -m bungeo_agent.seed_data --help
 
 ## 문서 언어
 
-- 기본 문서: 루트 `README.md`와 `docs/*.md`의 영어 문서
+- 번체 중국어(대만) 문서: 루트 `README.md`
+- 영어 문서: `README.en.md`와 `docs/*.md`
 - 한국어 문서: `README.ko.md`와 같은 파일명의 `docs/ko/*.md`
 - 대만 데모 등 시나리오별 문서는 영어 단독 작성 가능. 언어 디렉토리는 테마가 아닌 번역 구분용
 - 유지 기준: 양쪽 문서의 명령어·스키마·도구명·제한값·삭제 경고 일치, 각 페이지의 언어 전환 링크 유지

@@ -1,6 +1,6 @@
 # Setup
 
-[한국어](ko/setup.md) · [Quick start](../README.md#quick-start) · [Demo walkthrough](demo.md)
+[한국어](ko/setup.md) · [Quick start](../README.en.md#quick-start) · [Demo walkthrough](demo.md)
 
 ## Local environment
 

@@ -1,6 +1,6 @@
 # Taiwan talk: hongdoubing memory demo
 
-[Project](../README.md) · [Setup](setup.md) · [Memory model](memory.md) · [Tools](tools.md)
+[Project](../README.en.md) · [Setup](setup.md) · [Memory model](memory.md) · [Tools](tools.md)
 
 An English-language hongdoubing (Taiwanese wheel cake) variant of the bungeoppang demo. The memory implementation is shared; the agent's language, food vocabulary, geocoding settings, and seed data change.
 

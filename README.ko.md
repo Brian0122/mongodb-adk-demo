@@ -1,6 +1,6 @@
 # MongoDB ADK Demo: Bungeoppang Agent
 
-[English](README.md)
+[繁體中文](README.md) · [English](README.en.md)
 
 > “지난주 퇴근길에 먹은 슈크림 붕어빵, 어디였더라?”
 
