@@ -25,7 +25,7 @@ Atlas 還需要：
 ## 2. 安裝與設定
 
 ```bash
-git clone -b feat/zh-tw-demo https://github.com/Brian0122/mongodb-adk-demo.git
+git clone https://github.com/Brian0122/mongodb-adk-demo.git
 cd mongodb-adk-demo
 uv sync --extra dev --extra streamlit
 cp .env.example .env
