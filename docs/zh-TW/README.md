@@ -1,10 +1,10 @@
 # 紅豆餅記憶 Agent：台灣版執行說明
 
-[English](../../README.md) · [Demo 講稿](demo-taiwan.md) · [Setup（英文）](../setup.md) · [記憶模型（英文）](../memory.md) · [Tools（英文）](../tools.md)
+[English](../../README.md) · [Setup（英文）](../setup.md) · [記憶模型（英文）](../memory.md) · [Tools（英文）](../tools.md)
 
 用 Google ADK、Gemini 和 MongoDB Atlas 做的 agent 記憶 demo。Agent 會記得你去過哪些紅豆餅攤、給幾分、喜歡什麼口味，換一段新對話也不會忘記。
 
-這份文件以**全中文版**（`DEMO_THEME=hongdoubing_zh`）為主，從安裝到啟動照順序做即可。上台要說什麼、每一步的預期結果，請看 [Demo 講稿](demo-taiwan.md)。
+這份文件以**全中文版**（`DEMO_THEME=hongdoubing_zh`）為主，從安裝到啟動照順序做即可。啟動後，Demo UI 側欄有現成的中文提示詞可以直接點。
 
 > 所有攤位、造訪紀錄、評分與排隊時間皆為虛構。
 
@@ -58,7 +58,7 @@ uv run python -m bungeo_agent.seed_data --venue taipei_zh
 
 兩種介面共用同一個資料庫，擇一或同時開都可以。
 
-### Demo UI（建議上台用）
+### Demo UI（建議）
 
 ```bash
 uv run --extra streamlit streamlit run dev/demo_ui/app.py
@@ -69,7 +69,7 @@ uv run --extra streamlit streamlit run dev/demo_ui/app.py
 | 區塊 | 用途 |
 |---|---|
 | 側欄「選擇對話」 | 開新對話，或直接挑選過去的對話還原，ADK Web 開的也會列出 |
-| 側欄提示詞按鈕 | 依講稿步驟排列，點一下直接送出 |
+| 側欄提示詞按鈕 | 依 demo 步驟排列，點一下直接送出 |
 | 對話 | 和 agent 聊天，並顯示正在呼叫的工具 |
 | 🗺️ 地圖 | 攤位位置、口味與搜尋範圍 |
 | 🧠 記憶 | 各 collection 的文件數變化、短期記憶、偏好與造訪紀錄 |
@@ -138,7 +138,7 @@ uv run --extra dev pytest
 第一次詢問時要說出地點，例如「我在國立臺灣大學博雅教學館」。沒有地點時，工具會直接報錯，那一輪回答會中斷。
 
 **問「幫我找某口味」後，偏好被改了**
-Gemini 有時會把「想找」當成「喜歡」而寫入偏好。上台請照講稿的提示詞，彩排後記得重置。
+Gemini 有時會把「想找」當成「喜歡」而寫入偏好。發生時可以請它把偏好移除，或重置資料。
 
 **8501 已被占用**
 可能已經有一個 Demo UI 在跑。先停掉它，或在啟動指令最後加上 `--server.port 8502`。

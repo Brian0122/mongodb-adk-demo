@@ -12,7 +12,7 @@ All seeded stalls, visits, and queue times are fictional.
 
 **Taiwan talk variant:** an [English-language hongdoubing demo](docs/demo-taiwan.md) with the same memory implementation, a dedicated Taipei dataset, and a presentation walkthrough.
 
-**繁體中文：** [台灣版執行說明](docs/zh-TW/README.md)，包含全中文資料、Demo UI 與 [Demo 講稿](docs/zh-TW/demo-taiwan.md)。
+**繁體中文：** [台灣版執行說明](docs/zh-TW/README.md)，包含全中文資料與 Demo UI。
 
 ## Requirements
 
